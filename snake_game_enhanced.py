@@ -168,7 +168,7 @@ class Food:
         # Draw pulsing glow effect
         pulse = math.sin(self.animation_offset) * 3 + 8
         for i in range(3):
-            glow_size = BLOCK_SIZE + pulse + i * 3
+            glow_size = int(BLOCK_SIZE + pulse + i * 3)  # Convert to int
             glow_rect = pygame.Rect(
                 x - (glow_size - BLOCK_SIZE) // 2,
                 y - (glow_size - BLOCK_SIZE) // 2,
@@ -334,7 +334,7 @@ class Game:
         # Controls
         controls = [
             "CONTROLS:",
-            "↑ W / ↓ S / ← A / → D",
+            "WASD or Arrow Keys - Move",
             "P - Pause",
             "R - Restart",
             "Q / ESC - Quit"
